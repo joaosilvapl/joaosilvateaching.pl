@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joao Silva — angielski i matematyka dla dzieci | joaosilvateaching.pl</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230b3d2e%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2738%27%20font-weight%3D%27700%27%20fill%3D%27%23f5b921%27%20text-anchor%3D%27middle%27%3EJ%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Angielski i matematyka dla dzieci i młodzieży. Lekcje online i stacjonarne w Warszawie. Nowatorska metoda nauczania. Bezpłatna lekcja próbna 30 minut.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -208,19 +209,19 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
         <button type="button" id="place-online" aria-pressed="true">Online</button>
         <button type="button" id="place-warsaw" aria-pressed="false">Stacjonarnie w Warszawie</button>
       </div>
-      <p class="note" id="place-note" hidden>Lekcje stacjonarne w Warszawie: 100% człowiek 225 zł / 50 min, hybryda człowiek + AI 157,50 zł / 50 min.</p>
+      <p class="note" id="place-note" hidden>Lekcje stacjonarne w Warszawie: 100% człowiek 148,50 zł / 50 min, hybryda człowiek + AI 103,95 zł / 50 min.</p>
 
       <div class="grid two">
         <article class="card price-card">
           <h3>100% człowiek</h3>
-          <p class="price"><span data-price-full>150 zł</span> <small>/ 50 min</small></p>
+          <p class="price"><span data-price-full>99 zł</span> <small>/ 50 min</small></p>
           <p>Każda lekcja i cała praktyka bezpośrednio ze mną. To format lekcji próbnej i pierwszej regularnej lekcji.</p>
         </article>
 
         <article class="card price-card featured">
           <span class="badge">Bardzo polecana</span>
           <h3>Hybryda człowiek + AI</h3>
-          <p class="price"><span data-price-hybrid>105 zł</span> <small>/ 50 min</small></p>
+          <p class="price"><span data-price-hybrid>69,30 zł</span> <small>/ 50 min</small></p>
           <p class="slogan">Osiągnij swoje cele dużo szybciej za 70% kosztu.</p>
           <p>Lekcje ze mną oraz praktyka i informacja zwrotna z pomocą AI pomiędzy lekcjami.</p>
           <p><strong>Opcja hybrydowa dostępna po 1 regularnej lekcji, na której analizujemy razem z rodzicami, czy metoda hybrydowa pasuje dziecku.</strong> Lekcja próbna i pierwsza regularna lekcja są w formacie 100% człowiek.</p>
@@ -239,18 +240,18 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
           <tbody>
             <tr>
               <td><strong>Pakiet 4 lekcji</strong></td><td>10%</td>
-              <td><strong>540 zł</strong><br>135 zł za lekcję</td>
-              <td><strong>378 zł</strong><br>94,50 zł za lekcję</td>
+              <td><strong>356,40 zł</strong><br>89,10 zł za lekcję</td>
+              <td><strong>249,48 zł</strong><br>62,37 zł za lekcję</td>
             </tr>
             <tr>
               <td><strong>Pakiet 8 lekcji</strong></td><td>15%</td>
-              <td><strong>1 020 zł</strong><br>127,50 zł za lekcję</td>
-              <td><strong>714 zł</strong><br>89,25 zł za lekcję</td>
+              <td><strong>673,20 zł</strong><br>84,15 zł za lekcję</td>
+              <td><strong>471,24 zł</strong><br>58,91 zł za lekcję</td>
             </tr>
             <tr>
               <td><strong>Pakiet 20 lekcji</strong></td><td>30%</td>
-              <td><strong>2 100 zł</strong><br>105 zł za lekcję</td>
-              <td><strong>1 470 zł</strong><br>73,50 zł za lekcję</td>
+              <td><strong>1 386 zł</strong><br>69,30 zł za lekcję</td>
+              <td><strong>970,20 zł</strong><br>48,51 zł za lekcję</td>
             </tr>
           </tbody>
         </table>
@@ -307,8 +308,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
   function setPlace(warsaw){
     onlineBtn.setAttribute('aria-pressed', String(!warsaw));
     warsawBtn.setAttribute('aria-pressed', String(warsaw));
-    full.textContent = warsaw ? '225 zł' : '150 zł';
-    hybrid.textContent = warsaw ? '157,50 zł' : '105 zł';
+    full.textContent = warsaw ? '148,50 zł' : '99 zł';
+    hybrid.textContent = warsaw ? '103,95 zł' : '69,30 zł';
     note.hidden = !warsaw;
   }
   onlineBtn.addEventListener('click', function(){ setPlace(false); });
