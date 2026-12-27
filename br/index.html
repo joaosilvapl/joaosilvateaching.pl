@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joao Silva — aulas de inglês, matemática e português brasileiro em Varsóvia</title>
+<meta name="description" content="Aulas online e presenciais em Varsóvia: inglês e matemática para crianças, português brasileiro para crianças e adultos, Business English for IT. Aula experimental gratuita de 30 minutos.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://joaosilvateaching.pl/br/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Joao Silva — aulas em Varsóvia e online">
+<meta property="og:description" content="Inglês, matemática e português brasileiro. Aula experimental gratuita de 30 minutos.">
+<meta property="og:url" content="https://joaosilvateaching.pl/br/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B51RFCTX4N"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B51RFCTX4N');</script>
+<style>
+:root{
+  --bg:#06231a; --bg2:#0a2f22; --card:#0d3628; --line:#1c4a38;
+  --text:#f4f1e8; --muted:#c9d4cc; --amber:#f2a81d; --amber2:#ffc14d;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  line-height:1.6;font-size:17px}
+a{color:var(--amber2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(6,35,26,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-weight:800;color:var(--text);text-decoration:none;font-size:1.05rem}
+.brand span{color:var(--amber)}
+.nav nav{display:none;gap:22px}
+.nav nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav nav a:hover{color:var(--amber2)}
+@media(min-width:760px){.nav nav{display:flex}}
+.btn{display:inline-block;background:var(--amber);color:#231600;font-weight:800;
+  text-decoration:none;padding:13px 24px;border-radius:999px;border:2px solid var(--amber);
+  transition:transform .15s ease,background .15s ease}
+.btn:hover{background:var(--amber2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--amber2)}
+.btn.ghost:hover{background:rgba(242,168,29,.12)}
+.btn.small{padding:9px 18px;font-size:.95rem}
+.hero{padding:56px 0 44px;background:radial-gradient(900px 420px at 80% -10%,#14503a 0%,var(--bg) 60%)}
+.kicker{color:var(--amber);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;margin:0 0 10px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;margin:0 0 14px;font-weight:800}
+h2{font-size:clamp(1.55rem,4vw,2.2rem);line-height:1.2;margin:0 0 14px;font-weight:800}
+h3{font-size:1.25rem;margin:0 0 8px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:42rem;margin:0 0 26px}
+.hero-grid{display:grid;gap:34px;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.35fr .85fr}}
+.about-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-align:left}
+.about-card img{width:150px;height:150px;object-fit:cover;border-radius:50%;
+  border:4px solid var(--amber);display:block;margin-bottom:16px}
+.about-card p{color:var(--muted);margin:0 0 10px}
+.about-card .name{color:var(--text);font-weight:800;font-size:1.3rem;margin:0 0 6px}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.langs span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.9rem;color:var(--muted)}
+section{padding:52px 0}
+section.alt{background:var(--bg2)}
+.grid{display:grid;gap:22px}
+@media(min-width:860px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card p{color:var(--muted)}
+.card ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.card li{margin:5px 0}
+.video{position:relative;aspect-ratio:16/9;margin-top:18px;border-radius:14px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
+  border-radius:50%;background:var(--amber);color:#231600;font-weight:800;margin-bottom:14px}
+.toggle{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px;gap:5px;margin:6px 0 24px;flex-wrap:wrap}
+.toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;
+  padding:10px 20px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--amber);color:#231600}
+.price-card{position:relative}
+.price-card.featured{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber)}
+.badge{position:absolute;top:-14px;right:20px;background:var(--amber);color:#231600;
+  font-weight:800;font-size:.85rem;padding:4px 14px;border-radius:999px}
+.price{font-size:2.1rem;font-weight:800;margin:8px 0 2px}
+.price small{font-size:1rem;color:var(--muted);font-weight:600}
+.slogan{color:var(--amber2);font-weight:800;font-size:1.15rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--amber2)}
+td{color:var(--muted)}
+td strong{color:var(--text)}
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px}
+.cta{background:linear-gradient(135deg,#14503a,#0a2f22);border:1px solid var(--line);
+  border-radius:var(--radius);padding:34px 26px;text-align:center}
+.cta p{color:var(--muted);max-width:38rem;margin:0 auto 22px}
+.cta .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.contact-grid{display:grid;gap:26px;align-items:center}
+@media(min-width:760px){.contact-grid{grid-template-columns:auto 1fr}}
+.contact-grid img{width:140px;height:140px;object-fit:cover;border-radius:50%;border:4px solid var(--amber)}
+.contact-list{list-style:none;margin:16px 0 0;padding:0}
+.contact-list li{margin:9px 0}
+.contact-list a{font-weight:700;text-decoration:none}
+.contact-list a:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.95rem}
+:focus-visible{outline:3px solid var(--amber2);outline-offset:2px}
+</style>
+</head>
+<body><main><section><div class="wrap">
+<p><a href="/">Wersja polska</a> · <a href="/dorosli.html">Dorośli</a></p>
+<h1>Método inovador de ensino</h1>
+<p class="lead">Aulas ao vivo ou online comigo, adaptadas ao objetivo do seu filho ou ao seu.</p>
+<p>Sou brasileiro, engenheiro e gerente de TI, moro em Varsóvia há 20 anos. Também sou especialista em IA, e foi assim que criei este método inovador de ensino.</p>
+<h2>Para crianças</h2>
+<div class="grid two">
+<article class="card"><h3>Inglês para crianças</h3><p>Aulas amigáveis, no ritmo da criança, com jogos, músicas e materiais coloridos.</p><ul><li>confiança para falar, ouvir e ler</li><li>inglês da escola e preparação para provas</li><li>retorno para os pais depois das aulas</li></ul></article>
+<article class="card"><h3>Matemática para crianças</h3><p>Explicações pacientes, passo a passo, com lógica simples e exemplos do dia a dia.</p><ul><li>álgebra, lição de casa e matéria da escola</li><li>preparação para provas e exames</li><li>confiança sem decorar</li></ul></article>
+<article class="card"><h3>Português brasileiro para crianças</h3><p>Como brasileiro, ensino português desde o zero, brincando e conversando, com explicações em polonês quando ajuda.</p><ul><li>jogos, músicas e materiais coloridos</li><li>primeiras palavras, frases e confiança para falar</li><li>cultura do Brasil em cada aula</li></ul></article>
+</div>
+<h2 style="margin-top:48px">Para adultos</h2>
+<div class="grid two">
+<article class="card"><h3>Business English for IT</h3><p>Inglês prático para trabalhar em equipes internacionais de TI: reuniões, apresentações, e-mails, entrevistas e negociação.</p></article>
+<article class="card"><h3>Português brasileiro para adultos</h3><p>Do A1 em diante, com explicações em polonês: viagem ao Brasil ou a Portugal, parceiro, família, trabalho e Erasmus.</p></article>
+</div>
+<h2 style="margin-top:48px">Preços</h2>
+<p>100% humano: <strong>99 zł / 50 min</strong> online. Híbrido humano + IA: <strong>69,30 zł / 50 min</strong>, por 70% do valor, disponível depois da primeira aula regular. Presencial em Varsóvia: 148,50 zł e 103,95 zł.</p>
+<p>Como especialista em IA, conheço as ferramentas certas, que uso para analisar a escrita, a leitura, a fala, a fluência, o sotaque e outras habilidades da criança em inglês, e depois escolho exercícios que ajudam a melhorar essas habilidades.</p>
+<p><a class="btn" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2_PXaWO8AZoQk2YDgR-9M6PPVzIUmztRyGhRZXx6YXONhqfsZhkfj7RYUbS5Y5-ci8xsLLPn1H?gv=true">Agendar aula experimental gratuita de 30 min</a></p>
+<h2>Contato</h2>
+<p>Joao Silva<br><a href="mailto:joao@joaosilvateaching.pl">joao@joaosilvateaching.pl</a><br><a href="tel:+48532705415">+48 532 705 415</a><br><a href="https://wa.me/48532705415">WhatsApp</a></p>
+</div></section></main></body></html>
